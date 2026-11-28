@@ -28,8 +28,3 @@
 ## 3. Plans Dataset
 - Copied from `data/raw/plans.csv` completely unchanged.
 """
-
-with open('data/clean/README.md', 'w') as f:
-    f.write(readme_content)
-
-print("README.md written with full documentation report.")
