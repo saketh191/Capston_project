@@ -1,4 +1,3 @@
-readme_content = f"""# Data Cleaning & Standardization Report
 
 ## 1. Subscribers Dataset
 - **Exact Duplicates Removed**: 15 duplicate rows removed (leaving exactly 2,400 unique subscribers).
